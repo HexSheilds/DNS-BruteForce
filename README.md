@@ -558,12 +558,11 @@ The test suite validates CLI behavior, discovery components, DNS resolution, inv
 
 ## Important notes
 
-- Use this tool only on domains you own or are explicitly authorized to assess.
 - Passive discovery is enabled by default.
 - Static discovery methods are optional.
 - Dynamic discovery is disabled unless `--dynamic` is supplied.
 - Dynamic discovery requires both AltDNS and DNSGen.
-- AltDNS and DNSGen wordlists must remain separate.
+- AltDNS and DNSGen wordlists must remain separate
 - External tools must be installed and available in `PATH`.
 - Preflight should be run before starting a scan.
 - Each run is stored in a separate directory.
