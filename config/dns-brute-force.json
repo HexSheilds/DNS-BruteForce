@@ -1,0 +1,61 @@
+{
+  "execution": {
+    "domainPerRun": 1,
+    "order": [
+      "passive",
+      "crunch",
+      "assetnote"
+    ],
+    "defaultMethods": [
+      "passive"
+    ],
+    "batchMode": "sequential"
+  },
+  "passiveDiscovery": {
+    "tools": {
+      "subfinder": {
+        "enabled": true,
+        "timeoutMs": 180000
+      },
+      "amass": {
+        "enabled": false,
+        "mode": "passive",
+        "timeoutMs": 900000
+      },
+      "findomain": {
+        "enabled": true,
+        "timeoutMs": 180000
+      }
+    },
+    "output": "passive-discovered.txt"
+  },
+  "shuffleDns": {
+    "resolverFile": "config/dns/resolvers.txt",
+    "timeoutMs": 1800000,
+    "concurrency": 100,
+    "wildcardConcurrency": 25,
+    "retries": 2
+  },
+  "chunking": {
+    "enabled": true,
+    "size": 10000,
+    "parallelChunks": 1,
+    "resume": true
+  },
+  "dynamic": {
+    "enabled": true
+  },
+  "dnsRecords": {
+    "enabled": true,
+    "concurrency": 10,
+    "timeoutMs": 2500,
+    "tries": 1,
+    "maxCnameDepth": 8
+  },
+  "outputs": {
+    "assetnote": "assetnote-resolved.txt",
+    "crunch": "crunch-resolved.txt",
+    "passive": "passive-resolved.txt",
+    "final": "final-resolved-subdomains.txt"
+  }
+}

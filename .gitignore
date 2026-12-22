@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+results/
+data/dns-subdomains.json
+data/dns-subdomains.json.*
+*.tmp
+# Downloaded/generated runtime wordlists (do not commit large data files)
+wordlists/dns/brute-force/assetnote/
+wordlists/dns/brute-force/crunch/
+wordlists/dns/brute-force/dynamic/sources/
+wordlists/dns/brute-force/dns-bruteforce.txt
+
+wordlists/dns/brute-force/dynamic/metadata.json
+wordlists/dns/brute-force/static/combined/
+
+# Local backups and test artifacts
+*.backup
+*.backup.*
+*.test-backup
+*.test-backup.*
+*.bak
+*.bak.*
+
+# Generated wordlists
+wordlists/dns/brute-force/crunch/
+wordlists/dns/brute-force/assetnote/
+wordlists/dns/brute-force/dynamic/sources/
+wordlists/dns/brute-force/static/combined/
+
+# Timestamped backup files
+*.bak-*

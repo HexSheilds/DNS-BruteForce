@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "altdns": {
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/infosec-au/altdns/master/words.txt",
+      "output": "wordlists/dns/brute-force/dynamic/sources/altdns/words.txt"
+    },
+    "dnsgen": {
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/ProjectAnte/dnsgen/master/dnsgen/words.txt",
+      "output": "wordlists/dns/brute-force/dynamic/sources/dnsgen/words.txt"
+    }
+  },
+  "updatePolicy": {
+    "frequency": "manual"
+  },
+  "metadata": "wordlists/dns/brute-force/dynamic/metadata.json"
+}

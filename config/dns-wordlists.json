@@ -1,0 +1,42 @@
+{
+  "assetnote": {
+    "enabled": true,
+    "sources": {
+      "2mSubdomains": {
+        "enabled": true,
+        "url": "https://wordlists-cdn.assetnote.io/data/manual/2m-subdomains.txt"
+      },
+      "bestDnsWordlist": {
+        "enabled": true,
+        "url": "https://wordlists-cdn.assetnote.io/data/manual/best-dns-wordlist.txt"
+      },
+      "httpArchive": {
+        "enabled": true,
+        "manifestUrl": "https://wordlists-cdn.assetnote.io/data/automated.json",
+        "filePattern": "^httparchive_subdomains_(\\d{4}_\\d{2}_\\d{2})\\.txt$",
+        "select": "latest"
+      }
+    },
+    "output": "wordlists/dns/brute-force/assetnote/assetnote-dns-wordlist.txt",
+    "deduplicate": true,
+    "updatePolicy": {
+      "frequency": "monthly",
+      "day": 1,
+      "time": "03:00",
+      "timezone": "Asia/Tehran"
+    },
+    "sourcesDirectory": "wordlists/dns/brute-force/assetnote/sources",
+    "metadata": "wordlists/dns/brute-force/assetnote/metadata.json"
+  },
+  "crunch": {
+    "enabled": true,
+    "source": "wordlists/dns/brute-force/crunch/crunch-1-4.txt",
+    "independent": false,
+    "mergeWithAssetnote": true
+  },
+  "staticCombined": {
+    "enabled": true,
+    "output": "wordlists/dns/brute-force/static/combined/static-dns-wordlist.txt",
+    "deduplicate": true
+  }
+}
